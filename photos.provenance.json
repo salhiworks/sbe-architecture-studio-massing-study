@@ -1,0 +1,413 @@
+{
+  "about": "Provenance of every bundled photograph of architecture-studio-massing-study: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/architecture-studio-massing-study/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-28",
+  "originals": [
+    {
+      "master": "pexels-2059467.jpg",
+      "source": "pexels",
+      "pexelsId": 2059467,
+      "page": "https://www.pexels.com/photo/modern-house-2059467/",
+      "photographer": "Tobias Bjørkli",
+      "photographerProfile": "https://www.pexels.com/@tobiasbjorkli/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/2059467/pexels-photo-2059467.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4008,
+      "height": 5010,
+      "sha256": "12efccd68a862b85a9c5fa974b1a5fe675ed54f013a28383e2b82a3c17d2b813",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-wide",
+          "crop": {
+            "left": 0,
+            "top": 1700,
+            "width": 4008,
+            "height": 2100
+          },
+          "retouch": [],
+          "alt": "A white two-storey house with a deep timber-lined overhang and full-height glazing, lit from inside at dusk above a snow-covered slope."
+        },
+        {
+          "id": "hero-tall",
+          "crop": null,
+          "retouch": [],
+          "alt": "A white two-storey house with a deep timber-lined overhang and full-height glazing, lit from inside at dusk above a snow-covered slope."
+        }
+      ]
+    },
+    {
+      "master": "pexels-38344729.jpg",
+      "source": "pexels",
+      "pexelsId": 38344729,
+      "page": "https://www.pexels.com/photo/minimalist-interior-with-sunlit-concrete-walls-38344729/",
+      "photographer": "David Hernandez",
+      "photographerProfile": "https://www.pexels.com/@david-hernandez-3456252/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/38344729/pexels-photo-38344729.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3742,
+      "height": 4990,
+      "sha256": "b36e2f7c79d171402fac9b406c5db7e5039fdaf383d0905783ff2ae1dfc7b2ed",
+      "generated": false,
+      "uses": [
+        {
+          "id": "practice",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 300,
+              "top": 2300,
+              "width": 230,
+              "height": 640,
+              "blur": 14,
+              "why": "a printed sign with words on the wall"
+            },
+            {
+              "left": 930,
+              "top": 3010,
+              "width": 170,
+              "height": 150,
+              "blur": 10,
+              "why": "a lettered mark etched on the window"
+            }
+          ],
+          "alt": "A tall room of bare board-marked concrete, with daylight falling through a narrow full-height window onto the wall and floor."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9618124.jpg",
+      "source": "pexels",
+      "pexelsId": 9618124,
+      "page": "https://www.pexels.com/photo/spatial-planning-architectural-model-9618124/",
+      "photographer": "Ron Lach",
+      "photographerProfile": "https://www.pexels.com/@ron-lach/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9618124/pexels-photo-9618124.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4160,
+      "height": 6240,
+      "sha256": "f0e54c646b39ba363f251eada24a4a207a9b8491047bb7fbea861b92be4b9fa6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-feasibility",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 4160,
+            "height": 4100
+          },
+          "retouch": [],
+          "alt": "A card site model: small white houses on drawn plots along a road, with clumps of grey model trees."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8112856.jpg",
+      "source": "pexels",
+      "pexelsId": 8112856,
+      "page": "https://www.pexels.com/photo/modern-countryside-house-exterior-8112856/",
+      "photographer": "Rachel Claire",
+      "photographerProfile": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8112856/pexels-photo-8112856.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "408b93cc7366a01dc8c3cd5dabbe3e39f2b6ab5ad9822b6cfc06bd481270dbf2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-new-homes",
+          "crop": null,
+          "retouch": [],
+          "alt": "A small house clad in vertical dark timber with a black metal roof, two wall lamps lit at dusk, beside a gravel garden and a vineyard."
+        }
+      ]
+    },
+    {
+      "master": "pexels-323776.jpg",
+      "source": "pexels",
+      "pexelsId": 323776,
+      "page": "https://www.pexels.com/photo/modern-building-against-blue-sky-323776/",
+      "photographer": "Expect Best",
+      "photographerProfile": "https://www.pexels.com/@expect-best-79873/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/323776/pexels-photo-323776.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4581,
+      "height": 3787,
+      "sha256": "4ddf3b770686e1e9c2f0ae97749c2f49d2b4efacf9582a30fe620376d461e385",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-extensions",
+          "crop": null,
+          "retouch": [],
+          "alt": "A contemporary upper storey with a sloping roof, a wide glazed front behind a glass balustrade, white render and timber cladding, against a blue sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-38239967.jpg",
+      "source": "pexels",
+      "pexelsId": 38239967,
+      "page": "https://www.pexels.com/photo/rustic-barn-interior-with-sunlit-wooden-slats-38239967/",
+      "photographer": "Plato Terentev",
+      "photographerProfile": "https://www.pexels.com/@plato-terentev-3804555/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/38239967/pexels-photo-38239967.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4592,
+      "height": 3056,
+      "sha256": "eba9c3ebfb8a546cb4f64e27826b33d5b1c28e93e8b6dee7445f01c377d8e284",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-conversions",
+          "crop": null,
+          "retouch": [],
+          "alt": "The timber frame inside an old barn: crossing posts and braces with sunlight between the boards."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15511268.jpg",
+      "source": "pexels",
+      "pexelsId": 15511268,
+      "page": "https://www.pexels.com/photo/view-of-apartment-buildings-with-columns-in-west-end-glasgow-scotland-15511268/",
+      "photographer": "Radubradu",
+      "photographerProfile": "https://www.pexels.com/@radubradu-395822838/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15511268/pexels-photo-15511268.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4032,
+      "height": 3024,
+      "sha256": "6fcc9b6e688d16ae11f85c1159ad40b25a8f06ac60bf74bf33bd472ac29c729b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-planning",
+          "crop": {
+            "left": 1300,
+            "top": 0,
+            "width": 2732,
+            "height": 3024
+          },
+          "retouch": [],
+          "alt": "A curving sandstone terrace with fluted Ionic columns at its doorways, iron railings and first-floor balconies."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4577688.jpg",
+      "source": "pexels",
+      "pexelsId": 4577688,
+      "page": "https://www.pexels.com/photo/wooden-staircase-in-modern-apartment-building-4577688/",
+      "photographer": "Rachel Claire",
+      "photographerProfile": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4577688/pexels-photo-4577688.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 1728,
+      "height": 2592,
+      "sha256": "7b7bfb83e2ba8b398a812d0dd665937a69a6560b074d45a7c0840118d4a7e1d2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-interiors",
+          "crop": null,
+          "retouch": [],
+          "alt": "Cantilevered timber stair treads rising along a smooth grey plastered wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-145661.jpg",
+      "source": "pexels",
+      "pexelsId": 145661,
+      "page": "https://www.pexels.com/photo/white-2-storey-house-145661/",
+      "photographer": "Mike Bird",
+      "photographerProfile": "https://www.pexels.com/@mikebird/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/145661/pexels-photo-145661.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 3376,
+      "sha256": "9d034970952b3df842fbb4a862be0b2fbe38b042f0e5a6b205b3d7c42d79546a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "glazed-gable",
+          "crop": {
+            "left": 1300,
+            "top": 0,
+            "width": 3400,
+            "height": 1800
+          },
+          "retouch": [],
+          "alt": "The gable end of a rendered house glazed to the ridge in oak-framed panes, above a weathered timber beam, reflecting the trees opposite."
+        }
+      ]
+    },
+    {
+      "master": "pexels-28993989.jpg",
+      "source": "pexels",
+      "pexelsId": 28993989,
+      "page": "https://www.pexels.com/photo/modern-concrete-architectural-space-with-minimalist-design-28993989/",
+      "photographer": "Jean-Daniel Francoeur",
+      "photographerProfile": "https://www.pexels.com/@jean-daniel/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/28993989/pexels-photo-28993989.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4555,
+      "height": 6832,
+      "sha256": "9d9c099021cbe5da2d2f4f5efaf14aeef828dc274059a4b3b1b2c37b2d7c75b1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "concrete-room-a",
+          "crop": null,
+          "retouch": [],
+          "alt": "Tall walls of smooth tie-holed concrete panels meeting at a corner, lit by a strip of daylight along one edge."
+        }
+      ]
+    },
+    {
+      "master": "pexels-28993988.jpg",
+      "source": "pexels",
+      "pexelsId": 28993988,
+      "page": "https://www.pexels.com/photo/minimalist-concrete-architecture-with-simple-blocks-28993988/",
+      "photographer": "Jean-Daniel Francoeur",
+      "photographerProfile": "https://www.pexels.com/@jean-daniel/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/28993988/pexels-photo-28993988.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4559,
+      "height": 6839,
+      "sha256": "4e73569907bbd857208558edc93f891ef718ddac65db5962754cddb4bd87aebe",
+      "generated": false,
+      "uses": [
+        {
+          "id": "concrete-room-b",
+          "crop": null,
+          "retouch": [],
+          "alt": "A concrete wall of large tie-holed panels rising above a few low concrete blocks used as seats."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14303621.jpg",
+      "source": "pexels",
+      "pexelsId": 14303621,
+      "page": "https://www.pexels.com/photo/stairway-from-the-underground-14303621/",
+      "photographer": "joao Guerreiro",
+      "photographerProfile": "https://www.pexels.com/@gunas4life/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14303621/pexels-photo-14303621.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4090,
+      "height": 6135,
+      "sha256": "3adbb921a984e2b549ec166a5c30f4e30ca36e1647bb0c31b63c5ff2c039109e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "concrete-stair",
+          "crop": null,
+          "retouch": [],
+          "alt": "A straight concrete stair climbing beside a bare concrete wall towards daylight, with a thin steel handrail."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14086482.jpg",
+      "source": "pexels",
+      "pexelsId": 14086482,
+      "page": "https://www.pexels.com/photo/concrete-building-under-a-clear-blue-sky-14086482/",
+      "photographer": "David Brown",
+      "photographerProfile": "https://www.pexels.com/@ninobur/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14086482/pexels-photo-14086482.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3491,
+      "height": 5236,
+      "sha256": "d4c51ee459c75d1a2bb5f09e93403ddb01d37ce175dc9bad60bbbee8f7157ff9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "concrete-wall",
+          "crop": null,
+          "retouch": [],
+          "alt": "The corner of a board-marked concrete building against a clear blue sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-17115287.jpg",
+      "source": "pexels",
+      "pexelsId": 17115287,
+      "page": "https://www.pexels.com/photo/sktetch-of-a-building-design-on-the-desk-17115287/",
+      "photographer": "Czapp Árpád",
+      "photographerProfile": "https://www.pexels.com/@czapp-arpad-3647289/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17115287/pexels-photo-17115287.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5184,
+      "height": 2800,
+      "sha256": "dda7fabea53ae5efae83319b5db41296ce80b7d2cd9174e226ed25541069d821",
+      "generated": false,
+      "uses": [
+        {
+          "id": "about-drawing",
+          "crop": {
+            "left": 1150,
+            "top": 0,
+            "width": 3450,
+            "height": 1800
+          },
+          "retouch": [
+            {
+              "left": 3250,
+              "top": 1450,
+              "width": 1350,
+              "height": 350,
+              "blur": 9,
+              "why": "brand names printed on a pencil tin and pencils"
+            }
+          ],
+          "alt": "A pencil perspective of a small stone-and-timber house taped to a drawing board, with a set square and a tin of pencils."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10569132.jpg",
+      "source": "pexels",
+      "pexelsId": 10569132,
+      "page": "https://www.pexels.com/photo/aerial-view-of-the-glasgow-cityscape-10569132/",
+      "photographer": "Lewis Ashton",
+      "photographerProfile": "https://www.pexels.com/@lewis-ashton-117694088/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10569132/pexels-photo-10569132.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 8000,
+      "height": 6000,
+      "sha256": "1410a46a2ba2e2d22216c8e434c0bcd3f6b1ea1d61de31e9a4f06b59f85fb96d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "areas-city",
+          "crop": {
+            "left": 0,
+            "top": 1500,
+            "width": 8000,
+            "height": 4500
+          },
+          "retouch": [],
+          "alt": "Glasgow from the air: curving sandstone terraces around an oval garden, church towers and the city stretching to the hills."
+        }
+      ]
+    }
+  ]
+}
