@@ -23,7 +23,7 @@ export function Wordmark({ name }: { name: string }) {
   return (
     <span className="wordmark">
       <Mark />
-      <span className="wordmark-name">
+      <span className={`wordmark-name${name.length > 14 ? ' is-long' : ''}`}>
         {parts.map((p, i) =>
           p === '&' ? (
             <em key={i} className="wordmark-amp">
